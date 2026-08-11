@@ -1,0 +1,381 @@
+[
+  {
+    "slug": "seo",
+    "title": "SEO",
+    "tagline": "Compound organic growth built on technical rigour and topical authority.",
+    "icon": "Search",
+    "category": "Performance",
+    "description": "We build organic search programmes that compound.dd",
+    "features": [
+      "Technical audit & fix roadmap",
+      "Topical authority map",
+      "Content production",
+      "Digital PR & links"
+    ],
+    "benefits": [
+      "Rank for commercial-intent terms that actually convert",
+      "Reduce paid dependency with a durable organic channel"
+    ],
+    "process": []
+  },
+  {
+    "slug": "local-seo",
+    "title": "Local SEO",
+    "tagline": "Own the map pack in every city you trade in.",
+    "icon": "MapPin",
+    "category": "Performance",
+    "description": "Multi-location visibility engineered end to end.",
+    "features": [
+      "GBP optimisation",
+      "Citation cleanup",
+      "Review engine",
+      "Location page build"
+    ],
+    "benefits": [
+      "Map pack visibility",
+      "Higher call and direction volume"
+    ]
+  },
+  {
+    "slug": "technical-seo",
+    "title": "Technical SEO",
+    "tagline": "Crawl, index, render and Core Web Vitals — solved at the source.",
+    "icon": "Settings",
+    "category": "Performance",
+    "description": "Log-file analysis, render diffing, index bloat control.",
+    "features": [
+      "Log-file analysis",
+      "Render audit",
+      "CWV engineering",
+      "Migration support"
+    ],
+    "benefits": [
+      "Faster indexation",
+      "Green Core Web Vitals"
+    ]
+  },
+  {
+    "slug": "google-ads",
+    "title": "Google Ads",
+    "tagline": "Search, Shopping, PMax and Demand Gen managed to profit, not spend.",
+    "icon": "Megaphone",
+    "category": "Performance",
+    "description": "We manage Google Ads against contribution margin.",
+    "features": [
+      "Account rebuild",
+      "Offline conversion import",
+      "Creative testing",
+      "Profit dashboards"
+    ],
+    "benefits": [
+      "Lower blended CPA",
+      "Cleaner attribution signals"
+    ]
+  },
+  {
+    "slug": "meta-ads",
+    "title": "Meta Ads",
+    "tagline": "Creative-led paid social with a testing engine behind it.",
+    "icon": "Share2",
+    "category": "Performance",
+    "description": "Meta wins on creative volume and signal quality.",
+    "features": [
+      "CAPI setup",
+      "Creative pipeline",
+      "Audience architecture",
+      "Incrementality tests"
+    ],
+    "benefits": [
+      "High-velocity creative testing",
+      "Server-side signal quality"
+    ]
+  },
+  {
+    "slug": "tiktok-ads",
+    "title": "TikTok Ads",
+    "tagline": "Native-first creative that performs, not repurposed TV cuts.",
+    "icon": "Video",
+    "category": "Performance",
+    "description": "In-house creators, hook testing and Spark Ads partnerships.",
+    "features": [
+      "Creator sourcing",
+      "Hook library",
+      "Spark Ads management",
+      "Weekly reporting"
+    ],
+    "benefits": [
+      "Native creative production",
+      "Hook-level testing"
+    ]
+  },
+  {
+    "slug": "social-media-marketing",
+    "title": "Social Media Marketing",
+    "tagline": "Always-on brand presence with a distinct point of view.",
+    "icon": "Twitter",
+    "category": "Creative",
+    "description": "Strategy, calendar, production and community management.",
+    "features": [
+      "Channel strategy",
+      "Content calendar",
+      "Production",
+      "Community management"
+    ],
+    "benefits": [
+      "Consistent brand voice",
+      "Owned audience growth"
+    ]
+  },
+  {
+    "slug": "content-marketing",
+    "title": "Content Marketing",
+    "tagline": "Editorial that earns attention and links, not filler.",
+    "icon": "FileText",
+    "category": "Creative",
+    "description": "Subject-matter interviews, original data and distribution.",
+    "features": [
+      "Editorial strategy",
+      "Long-form production",
+      "Original research",
+      "Distribution plan"
+    ],
+    "benefits": [
+      "Authority in your category",
+      "Sales enablement assets"
+    ]
+  },
+  {
+    "slug": "email-marketing",
+    "title": "Email Marketing",
+    "tagline": "Lifecycle programmes that turn lists into revenue lines.",
+    "icon": "Mail",
+    "category": "Growth Ops",
+    "description": "Segmentation, flows and campaign calendars.",
+    "features": [
+      "Flow architecture",
+      "Template system",
+      "Deliverability audit",
+      "Campaign calendar"
+    ],
+    "benefits": [
+      "Higher repeat revenue",
+      "Reactivated dormant lists"
+    ]
+  },
+  {
+    "slug": "marketing-automation",
+    "title": "Marketing Automation",
+    "tagline": "Your CRM, stack and handoffs — wired to work while you sleep.",
+    "icon": "Cpu",
+    "category": "Growth Ops",
+    "description": "We design the plumbing: lead scoring, routing, enrichment.",
+    "features": [
+      "Stack audit",
+      "Lifecycle mapping",
+      "Automation build",
+      "Team enablement"
+    ],
+    "benefits": [
+      "Faster lead response",
+      "Cleaner CRM data"
+    ]
+  },
+  {
+    "slug": "brand-strategy",
+    "title": "Brand Strategy",
+    "tagline": "Positioning sharp enough to make the media buy cheaper.",
+    "icon": "Target",
+    "category": "Creative",
+    "description": "Category research, positioning, messaging hierarchy and brand codes.",
+    "features": [
+      "Category research",
+      "Positioning platform",
+      "Messaging framework",
+      "Brand codes"
+    ],
+    "benefits": [
+      "Distinct market position",
+      "Message consistency"
+    ]
+  },
+  {
+    "slug": "graphic-design",
+    "title": "Graphic Design",
+    "tagline": "Design systems and campaign assets with a premium finish.",
+    "icon": "PenTool",
+    "category": "Creative",
+    "description": "From pitch decks to OOH, an in-house studio.",
+    "features": [
+      "Asset system",
+      "Campaign design",
+      "Print & OOH",
+      "Template kits"
+    ],
+    "benefits": [
+      "Consistent visual identity",
+      "Fast asset turnaround"
+    ]
+  },
+  {
+    "slug": "logo-design",
+    "title": "Logo Design",
+    "tagline": "Marks built for scale — from favicon to billboard.",
+    "icon": "Layers",
+    "category": "Creative",
+    "description": "Research-led identity design.",
+    "features": [
+      "Discovery",
+      "Concept routes",
+      "Refinement",
+      "Brand guidelines"
+    ],
+    "benefits": [
+      "Distinctive, ownable mark",
+      "Full file library"
+    ]
+  },
+  {
+    "slug": "ui-ux-design",
+    "title": "UI/UX Design",
+    "tagline": "Interfaces designed around the job the user came to do.",
+    "icon": "Layout",
+    "category": "Build",
+    "description": "Research, flows, prototypes and a component library.",
+    "features": [
+      "User research",
+      "Flows & wireframes",
+      "Hi-fi prototype",
+      "Component library"
+    ],
+    "benefits": [
+      "Higher task completion",
+      "Fewer support tickets"
+    ]
+  },
+  {
+    "slug": "website-design",
+    "title": "Website Design",
+    "tagline": "Sites that look expensive and behave even better.",
+    "icon": "Monitor",
+    "category": "Build",
+    "description": "Conversion-first web design with art direction.",
+    "features": [
+      "Art direction",
+      "Page design",
+      "Design system",
+      "Handoff"
+    ],
+    "benefits": [
+      "Premium first impression",
+      "Conversion-first structure"
+    ]
+  },
+  {
+    "slug": "website-development",
+    "title": "Website Development",
+    "tagline": "Fast, accessible, SEO-ready front ends.",
+    "icon": "Code2",
+    "category": "Build",
+    "description": "Modern component-based builds.",
+    "features": [
+      "Front-end build",
+      "CMS integration",
+      "QA & accessibility",
+      "Launch support"
+    ],
+    "benefits": [
+      "Green Core Web Vitals",
+      "Accessible markup"
+    ]
+  },
+  {
+    "slug": "landing-pages",
+    "title": "Landing Pages",
+    "tagline": "Campaign pages shipped in days, tested every week.",
+    "icon": "LayoutTemplate",
+    "category": "Build",
+    "description": "A modular landing page system.",
+    "features": [
+      "Modular block library",
+      "Page builds",
+      "Test plan",
+      "Analytics wiring"
+    ],
+    "benefits": [
+      "Days, not sprints",
+      "Built-in A/B testing"
+    ]
+  },
+  {
+    "slug": "shopify-development",
+    "title": "Shopify Development",
+    "tagline": "Storefronts engineered for AOV and speed.",
+    "icon": "ShoppingBag",
+    "category": "Build",
+    "description": "Theme and headless Shopify builds.",
+    "features": [
+      "Theme/headless build",
+      "App rationalisation",
+      "Checkout optimisation",
+      "Speed engineering"
+    ],
+    "benefits": [
+      "Faster storefronts",
+      "Higher AOV"
+    ]
+  },
+  {
+    "slug": "wordpress-development",
+    "title": "WordPress Development",
+    "tagline": "Enterprise WordPress without the plugin sprawl.",
+    "icon": "Globe",
+    "category": "Build",
+    "description": "Custom block themes, hardened security.",
+    "features": [
+      "Block theme build",
+      "Migration",
+      "Performance tuning",
+      "Editor training"
+    ],
+    "benefits": [
+      "No plugin sprawl",
+      "Hardened security"
+    ]
+  },
+  {
+    "slug": "conversion-rate-optimization",
+    "title": "Conversion Rate Optimization",
+    "tagline": "Structured experimentation that lifts revenue per session.",
+    "icon": "TrendingUp",
+    "category": "Growth Ops",
+    "description": "Research-backed hypotheses, statistically sound tests.",
+    "features": [
+      "Conversion research",
+      "Test roadmap",
+      "Build & QA",
+      "Learning library"
+    ],
+    "benefits": [
+      "More revenue from existing traffic",
+      "Evidence over opinion"
+    ]
+  },
+  {
+    "slug": "analytics-reporting",
+    "title": "Analytics & Reporting",
+    "tagline": "One number everyone trusts, updated daily.",
+    "icon": "BarChart3",
+    "category": "Growth Ops",
+    "description": "Server-side tracking, warehouse-backed modelling.",
+    "features": [
+      "Measurement plan",
+      "GA4 / server-side setup",
+      "Warehouse pipeline",
+      "Dashboard suite"
+    ],
+    "benefits": [
+      "Trustworthy data",
+      "Server-side tracking"
+    ]
+  }
+]

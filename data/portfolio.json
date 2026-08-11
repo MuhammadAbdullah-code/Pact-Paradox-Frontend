@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "northwind-organic-engine",
+    "title": "The organic engine that replaced a $90k/mo ad budget",
+    "client": "Northwind Logistics",
+    "year": 2025,
+    "category": "SEO",
+    "summary": "A technical rebuild plus topical authority programme took Northwind from page three to category leader in 11 months.",
+    "stats": [
+      "+412% organic sessions",
+      "-63% cost per lead",
+      "1,284 keywords in top 3"
+    ],
+    "liveUrl": "https://example.com",
+    "before": "Page-three visibility, 41 non-brand keywords, 6.1s LCP",
+    "after": "Category leader, 1,284 top-3 keywords, 1.4s LCP"
+  },
+  {
+    "slug": "lumen-paid-scale",
+    "title": "Scaling paid spend 5x while cutting CAC by a third",
+    "client": "Lumen & Co",
+    "year": 2025,
+    "category": "Paid Media",
+    "summary": "Server-side signals, a creative testing engine and margin-based bidding unlocked profitable scale.",
+    "stats": [
+      "4.8x ROAS",
+      "-34% CAC",
+      "$620k monthly spend"
+    ],
+    "liveUrl": "https://example.com",
+    "before": "2.1x ROAS, single-creative fatigue, broken attribution",
+    "after": "4.8x ROAS at 5x spend, 40 creatives/mo, clean CAPI signal"
+  },
+  {
+    "slug": "vertex-brand-web",
+    "title": "A brand and site rebuild that doubled enterprise demos",
+    "client": "Vertex Cloud",
+    "year": 2024,
+    "category": "Web Design",
+    "summary": "New positioning, identity system and a conversion-first website.",
+    "stats": [
+      "+118% demo requests",
+      "-41% bounce rate",
+      "98 Lighthouse score"
+    ],
+    "liveUrl": "https://example.com",
+    "before": "Generic template, 4.8s load, 0.9% demo conversion",
+    "after": "Custom design system, 0.9s load, 2.0% demo conversion"
+  },
+  {
+    "slug": "saffron-commerce",
+    "title": "From marketplace dependence to a $12M DTC channel",
+    "client": "Saffron Home",
+    "year": 2025,
+    "category": "E-commerce",
+    "summary": "Headless Shopify rebuild, lifecycle programme and CRO cadence.",
+    "stats": [
+      "$12.4M DTC revenue",
+      "+27% AOV",
+      "38% repeat rate"
+    ],
+    "liveUrl": "https://example.com",
+    "before": "82% marketplace revenue, 1.1% CVR, no lifecycle flows",
+    "after": "54% DTC revenue, 2.7% CVR, 14 lifecycle flows live"
+  },
+  {
+    "slug": "halcyon-identity",
+    "title": "Repositioning a 30-year-old firm for a new category",
+    "client": "Halcyon Partners",
+    "year": 2024,
+    "category": "Branding",
+    "summary": "Category research and a complete identity system.",
+    "stats": [
+      "+52% avg deal size",
+      "+96% inbound leads",
+      "3.1x brand recall"
+    ],
+    "liveUrl": "https://example.com",
+    "before": "Undifferentiated positioning, price-led pitches",
+    "after": "Owned category language, premium fee structure"
+  },
+  {
+    "slug": "orbitpay-local",
+    "title": "Map-pack dominance across 46 metro areas",
+    "client": "OrbitPay",
+    "year": 2025,
+    "category": "SEO",
+    "summary": "A location page system plus review engine.",
+    "stats": [
+      "46 cities top-3 map pack",
+      "+284% calls",
+      "+9x review volume"
+    ],
+    "liveUrl": "https://example.com",
+    "before": "9 cities ranking, 3.9 average rating",
+    "after": "46 cities in top 3, 4.8 average rating"
+  }
+]

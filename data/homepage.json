@@ -1,0 +1,54 @@
+{
+  "awards": [
+    "Best SEO Agency 2025 — Search Awards",
+    "Performance Agency of the Year — Drum Awards"
+  ],
+  "certifications": [
+    "Google Partner",
+    "Meta Business Partner",
+    "HubSpot Solutions Partner"
+  ],
+  "clients": [
+    "NORTHWIND",
+    "Lumen&Co",
+    "VERTEX",
+    "Halcyon",
+    "ORBIT PAY",
+    "Saffron",
+    "MERIDIAN",
+    "Kite Labs"
+  ],
+  "industries": [
+    "B2B SaaS",
+    "E-commerce",
+    "Professional Services",
+    "Consumer Goods",
+    "Fintech",
+    "Healthcare"
+  ],
+  "process": [
+    "Discovery & Audit",
+    "Strategy & Forecast",
+    "Build & Launch",
+    "Optimise & Scale"
+  ],
+  "stats": [
+    "312% Average organic growth in 12 months",
+    "$486M Client revenue influenced",
+    "240+ Brands scaled since 2014",
+    "97% Client retention rate"
+  ],
+  "contact_info": {
+    "email": "hello@pactparadox.com",
+    "phone": "+1 (415) 555-0148",
+    "address": "Suite 1400, 88 Market Row, San Francisco, CA",
+    "hours": "Mon – Fri · 9:00 – 18:00 PT",
+    "website": "https://pactparadox.com",
+    "social": {
+      "linkedin": "https://linkedin.com",
+      "instagram": "https://instagram.com",
+      "twitter": "https://x.com",
+      "youtube": "https://youtube.com"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "t1",
+    "name": "Dana Whitfield",
+    "role": "VP Marketing",
+    "company": "Northwind Logistics",
+    "text": "Eleven months in, organic is our largest and cheapest pipeline source. Pact Paradox did what three agencies before them promised."
+  },
+  {
+    "id": "t2",
+    "name": "Marcus Feld",
+    "role": "Head of Growth",
+    "company": "Lumen & Co",
+    "text": "They quintupled our spend without moving CAC in the wrong direction. The reporting is the clearest I have seen anywhere."
+  },
+  {
+    "id": "t3",
+    "name": "Priya Raman",
+    "role": "Founder",
+    "company": "Saffron Home",
+    "text": "A genuine partner. They pushed back on ideas that would have cost us money, which is rare and worth a lot."
+  },
+  {
+    "id": "t4",
+    "name": "Elliot Marsh",
+    "role": "CMO",
+    "company": "Vertex Cloud",
+    "text": "The rebrand and site rebuild doubled enterprise demo requests within a quarter. Sales stopped apologising for the website."
+  },
+  {
+    "id": "t5",
+    "name": "Amara Osei",
+    "role": "Director of Ecommerce",
+    "company": "Halcyon Partners",
+    "text": "Strategic, calm and precise. Every recommendation came with a model showing what it was worth."
+  },
+  {
+    "id": "t6",
+    "name": "Tom Bergstrom",
+    "role": "Founder",
+    "company": "Kite Labs",
+    "text": "We went from guessing to knowing. That is the honest summary of working with this team."
+  }
+]

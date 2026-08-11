@@ -1,0 +1,51 @@
+[
+  {
+    "id": "p1",
+    "name": "Growth",
+    "tagline": "One channel, full focus.",
+    "price": "3500",
+    "features": [
+      "Single channel (SEO or Paid or Email)",
+      "Monthly reporting & calls",
+      "Dedicated strategist",
+      "Slack access",
+      "Forecast model included"
+    ],
+    "cta": "Start with Growth",
+    "featured": false
+  },
+  {
+    "id": "p2",
+    "name": "Scale",
+    "tagline": "Multi-channel, one accountable team.",
+    "price": "9000",
+    "features": [
+      "Up to 3 channels",
+      "Full-funnel measurement setup",
+      "Creative & copy support",
+      "Bi-weekly strategy calls",
+      "Slack access",
+      "Quarterly planning session",
+      "Forecast model included"
+    ],
+    "cta": "Start with Scale",
+    "featured": true
+  },
+  {
+    "id": "p3",
+    "name": "Enterprise",
+    "tagline": "The full growth function, under one roof.",
+    "price": "22000",
+    "features": [
+      "Unlimited channels",
+      "Dedicated cross-functional team",
+      "Weekly executive reporting",
+      "Board-level dashboards",
+      "Custom SLA",
+      "Tech stack audit & implementation",
+      "Forecast model included"
+    ],
+    "cta": "Book a call",
+    "featured": false
+  }
+]

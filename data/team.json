@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tm1",
+    "name": "Elena Vasquez",
+    "role": "Managing Partner",
+    "bio": "18 years across performance and brand. Previously growth lead at two exits.",
+    "avatar": "",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": "tm2",
+    "name": "Marcus Vane",
+    "role": "Paid Media Director",
+    "bio": "Has managed north of $300M in media across search, social and retail.",
+    "avatar": "",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": "tm3",
+    "name": "Dana Cole",
+    "role": "Head of Organic",
+    "bio": "Technical SEO specialist. Rebuilt search for three enterprise migrations.",
+    "avatar": "",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": "tm4",
+    "name": "Noor Halabi",
+    "role": "Design Director",
+    "bio": "Brand systems and interface design for premium consumer and B2B.",
+    "avatar": "",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": "tm5",
+    "name": "Ines Roth",
+    "role": "Analytics Lead",
+    "bio": "Warehouse-first measurement and attribution strategy.",
+    "avatar": "",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": "tm6",
+    "name": "Jonah Pike",
+    "role": "CRO Lead",
+    "bio": "Runs the experimentation programme across all client accounts.",
+    "avatar": "",
+    "linkedin": "https://linkedin.com"
+  }
+]

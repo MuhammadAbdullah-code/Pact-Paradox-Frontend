@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "northwind-logistics",
+    "client": "Northwind Logistics",
+    "industry": "B2B Logistics",
+    "title": "41333% organic growth and a 63% lower cost per lead",
+    "summary": "Northwind was buying every lead. Eleven months later, organic search became their cheapest and largest pipeline source.",
+    "results": [
+      "+412% organic sessions",
+      "-63% cost per lead",
+      "$18.6M qualified pipeline",
+      "1,284 top-3 keywords"
+    ],
+    "problem": "Northwind depended on paid search for 94% of inbound leads. Rising CPCs pushed cost per qualified lead past $480.",
+    "strategy": [
+      "Rebuild technical foundations before publishing a single new page",
+      "Map buyer intent across freight, warehousing and last-mile clusters",
+      "Publish service and location pages against a topical authority model"
+    ],
+    "outcome": "Organic overtook paid as the primary pipeline source in month nine.",
+    "quote": "They rebuilt the foundation first and refused to publish anything until it was right.",
+    "execution": [],
+    "timeline": [],
+    "growth": []
+  },
+  {
+    "slug": "lumen-and-co",
+    "client": "Lumen & Co",
+    "industry": "Consumer Electronics",
+    "title": "5x paid spend at a 34% lower cost of acquisition",
+    "summary": "A creative engine and clean measurement let Lumen scale from $124k to $620k monthly media without CAC drift.",
+    "results": [
+      "4.8x blended ROAS",
+      "-34% CAC",
+      "$620k monthly spend",
+      "+390% revenue"
+    ],
+    "problem": "Lumen had plateaued. Attribution was broken after iOS changes, creative refreshed monthly at best.",
+    "strategy": [
+      "Rebuild measurement on server-side events and margin-based targets",
+      "Install a weekly creative concept pipeline",
+      "Restructure accounts around incrementality, not last click"
+    ],
+    "outcome": "Lumen now scales spend monthly with a documented playbook and a creative pipeline that never runs dry.",
+    "quote": "The first thing they fixed was our data. Everything else only worked because that came first."
+  },
+  {
+    "slug": "saffron-home",
+    "client": "Saffron Home",
+    "industry": "Home & Living",
+    "title": "Building a $12.4M direct channel in 18 months",
+    "summary": "Headless commerce, lifecycle marketing and relentless CRO reduced marketplace dependence from 82% to 46%.",
+    "results": [
+      "$12.4M DTC revenue",
+      "2.7% conversion rate",
+      "+27% AOV",
+      "38% repeat rate"
+    ],
+    "problem": "Saffron sold beautifully on marketplaces and nowhere else. Margins were thin, customer data belonged to someone else.",
+    "strategy": [
+      "Rebuild the storefront headless for speed and merchandising control",
+      "Own the customer relationship through lifecycle email and SMS",
+      "Run a continuous experimentation programme on PDP and checkout"
+    ],
+    "outcome": "Saffron now launches categories DTC-first and negotiates marketplace terms from a position of strength.",
+    "quote": "We stopped renting our customers. That single shift changed the economics of the whole business."
+  }
+]
