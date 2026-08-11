@@ -161,7 +161,7 @@ export default function SettingsAdmin() {
         {tab === "stats" && (
           <div className="space-y-5 rounded-2xl border border-white/8 bg-white/4 p-6">
             <h2 className="font-display font-bold text-white">Homepage stats</h2>
-            <p className="text-sm text-white/50">These appear in the stats strip on the homepage. Format: "312% Average organic growth"</p>
+            <p className="text-sm text-white/50">These appear in the stats strip on the homepage. Format: &ldquo;312% Average organic growth&rdquo;</p>
             <FormField label="Stats" hint="Press Enter or comma to add each stat">
               <TagsInput value={data.stats} onChange={(v) => setData((d) => ({ ...d, stats: v }))} placeholder="e.g. 312% Average organic growth" />
             </FormField>
