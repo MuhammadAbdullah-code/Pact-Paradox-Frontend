@@ -209,7 +209,7 @@ export default async function Home() {
               <Reveal key={t.name} delay={i * 70}>
                 <figure className="flex h-full flex-col rounded-3xl border border-border bg-card p-7 hover-lift">
                   <Quote className="h-6 w-6 text-primary/40" />
-                  <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-foreground/80">"{t.text}"</blockquote>
+                  <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-foreground/80">&ldquo;{t.text}&rdquo;</blockquote>
                   <figcaption className="mt-6 border-t border-border pt-4">
                     <p className="font-semibold">{t.name}</p>
                     <p className="text-xs text-muted-foreground">{t.role}, {t.company}</p>

@@ -285,7 +285,7 @@ export function ConfirmDeleteModal({
           <AlertTriangle className="h-7 w-7" />
         </div>
         <div>
-          <p className="font-semibold text-white">Delete "{itemName}"?</p>
+          <p className="font-semibold text-white">Delete &ldquo;{itemName}&rdquo;?</p>
           <p className="mt-1 text-sm text-white/50">This action cannot be undone.</p>
         </div>
         <div className="flex w-full gap-3 pt-2">
