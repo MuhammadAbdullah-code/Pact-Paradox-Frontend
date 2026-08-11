@@ -37,13 +37,13 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   let metaPixelId = "";
   if (!isAdmin) {
     try {
-      const { default: fs } = await import("fs/promises");
-      const { default: path } = await import("path");
-      const filePath = path.join(process.cwd(), "data", "pixels.json");
-      const raw = await fs.readFile(filePath, "utf-8");
-      const pixels = JSON.parse(raw) as { meta?: { pixel_id?: string; enabled?: boolean } };
-      if (pixels?.meta?.enabled && pixels.meta.pixel_id?.trim()) {
-        metaPixelId = pixels.meta.pixel_id.trim();
+      const base = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "http://localhost:3000";
+      const res = await fetch(`${base}/api/pixels`, { cache: "no-store" });
+      if (res.ok) {
+        const pixels = await res.json() as { meta?: { pixel_id?: string; enabled?: boolean } };
+        if (pixels?.meta?.enabled && pixels.meta.pixel_id?.trim()) {
+          metaPixelId = pixels.meta.pixel_id.trim();
+        }
       }
     } catch {
       // Pixel config unavailable — skip injection silently
