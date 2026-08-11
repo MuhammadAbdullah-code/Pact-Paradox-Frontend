@@ -19,8 +19,16 @@ const DEFAULT: PixelsData = {
 
 export async function GET() {
   const stored = await readData<Partial<PixelsData>>("pixels");
+
+  // Env variables take priority over file-based storage (required for Vercel)
+  const envPixelId = process.env.META_PIXEL_ID?.trim() ?? "";
+  const envPixelEnabled = process.env.META_PIXEL_ENABLED === "true";
+
   const data: PixelsData = {
-    meta: { ...DEFAULT.meta, ...(stored.meta ?? {}) },
+    meta: {
+      pixel_id: envPixelId || stored.meta?.pixel_id || DEFAULT.meta.pixel_id,
+      enabled: envPixelId ? envPixelEnabled : (stored.meta?.enabled ?? DEFAULT.meta.enabled),
+    },
   };
   return NextResponse.json(data);
 }

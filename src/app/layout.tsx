@@ -37,12 +37,21 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   let metaPixelId = "";
   if (!isAdmin) {
     try {
-      const base = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "http://localhost:3000";
-      const res = await fetch(`${base}/api/pixels`, { cache: "no-store" });
-      if (res.ok) {
-        const pixels = await res.json() as { meta?: { pixel_id?: string; enabled?: boolean } };
-        if (pixels?.meta?.enabled && pixels.meta.pixel_id?.trim()) {
-          metaPixelId = pixels.meta.pixel_id.trim();
+      // First check environment variables (works on Vercel)
+      const envPixelId = process.env.META_PIXEL_ID?.trim();
+      const envPixelEnabled = process.env.META_PIXEL_ENABLED === "true";
+
+      if (envPixelId && envPixelEnabled) {
+        metaPixelId = envPixelId;
+      } else {
+        // Fallback to API (for local dev)
+        const base = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "http://localhost:3000";
+        const res = await fetch(`${base}/api/pixels`, { cache: "no-store" });
+        if (res.ok) {
+          const pixels = await res.json() as { meta?: { pixel_id?: string; enabled?: boolean } };
+          if (pixels?.meta?.enabled && pixels.meta.pixel_id?.trim()) {
+            metaPixelId = pixels.meta.pixel_id.trim();
+          }
         }
       }
     } catch {
